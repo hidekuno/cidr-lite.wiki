@@ -9,7 +9,7 @@
 | Class B | 10 |128.0～191.255|
 | Class C | 110|192.0.0～223.255.255|
 
-*a
+- *a
 ```
 sqlite> select min(subnetmask) from ipaddr_v4;
 8
