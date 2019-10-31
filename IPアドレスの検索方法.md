@@ -1,3 +1,10 @@
 ### 検索処理ロジック ### 
 - 全レコードの内、8bit分の前方一致を行う
 - 上記で絞ったレコードに対して、networkアドレス分の一致を行う
+
+v0.1での結果
+```
+sqlite> select country, cidr from ipaddr_v4 where addr like substr('11010010111011110100111001011011',1,subnetmask) || '%';
+JP|210.236.0.0/14
+Run Time: real 0.069 user 0.059143 sys 0.010005
+```
