@@ -8,3 +8,11 @@ sqlite> select country, cidr from ipaddr_v4 where addr like substr('110100101110
 JP|210.236.0.0/14
 Run Time: real 0.069 user 0.059143 sys 0.010005
 ```
+改良版での結果
+```
+sqlite> select country, cidr
+   ...> from (select addr, country, cidr, subnetmask from ipaddr_v4 where addr like '11010010%') as a
+   ...> where addr like substr('11010010111011110100111001011011',1,subnetmask) || '%';
+JP|210.236.0.0/14
+Run Time: real 0.001 user 0.001043 sys 0.000006
+```
