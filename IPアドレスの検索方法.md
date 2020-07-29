@@ -1,5 +1,5 @@
 ### 検索処理ロジック ### 
-- 全レコードの内、8bit分(*a)の前方一致を行う
+- 全レコードの内、8bit分の前方一致を行う
 ```
 sqlite> select min(subnetmask) from ipaddr_v4;
 8
@@ -21,13 +21,6 @@ sqlite>
 | A | 10.0.0.0 ～ 10.255.255.255|
 | B | 172.16.0.0 ～ 172.31.255.255|
 | C | 192.168.0.0 ～ 192.168.255.255|
-
-- *a
-```
-sqlite> select min(subnetmask) from ipaddr_v4;
-8
-sqlite> 
-```
 
 v0.1での結果
 ```
