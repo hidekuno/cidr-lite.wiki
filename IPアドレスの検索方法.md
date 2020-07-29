@@ -1,5 +1,10 @@
 ### 検索処理ロジック ### 
 - 全レコードの内、8bit分(*a)の前方一致を行う
+```
+sqlite> select min(subnetmask) from ipaddr_v4;
+8
+sqlite> 
+```
 - 上記で絞ったレコードに対して、networkアドレス分の一致を行う
 - IPアドレス データ表
 
