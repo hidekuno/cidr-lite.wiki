@@ -2,8 +2,10 @@
 
 | 種類   | 説明 | 
 |--------|--------|
-| unicast address |1 つのインターフェースを指定する. unicast addressの宛先に送信されるパケットは、 1 つのhostから宛先hostに送達される.|
-| anycast address|1 つのアドレスを共用するインターフェースの集合 (別々の場所にある場合もある) をすべて指定する.anycast addressに送信されるパケットは、anycast group中の最寄りのメンバーだけに送達される. |
+| unicast address |IPv4のユニキャストと同じように、1対1の通信で利用されるアドレス.|
+| multicast address |IPv4のマルチキャストと同じく、1対グループの通信で利用されるアドレス.|
+| anycast address|IPv4にはないアドレス. マルチキャストと同じくグループ宛ての通信となるがグループに属する1つのインターフェースにパケットが到達すると、それ以上は配送されない|
+
 
 - unicast addressの種類
 
