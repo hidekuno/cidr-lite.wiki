@@ -11,7 +11,7 @@ $
 ```
 
 ```
-$ pycodestyle cidr_search.py
+$ pycodestyle --ignore="E501" cidr_search.py
 cidr_search.py:15:1: E302 expected 2 blank lines, found 1
 cidr_search.py:22:1: E302 expected 2 blank lines, found 1
 cidr_search.py:22:23: E231 missing whitespace after ','
@@ -19,18 +19,14 @@ cidr_search.py:22:30: E231 missing whitespace after ','
 cidr_search.py:25:26: E712 comparison to True should be 'if cond is True:' or 'if cond:'
 cidr_search.py:27:28: E712 comparison to True should be 'if cond is True:' or 'if cond:'
 cidr_search.py:37:41: E231 missing whitespace after ','
+cidr_search.py:37:69: E226 missing whitespace around arithmetic operator
 cidr_search.py:37:80: E231 missing whitespace after ','
-cidr_search.py:37:80: E501 line too long (86 > 79 characters)
-cidr_search.py:44:80: E501 line too long (86 > 79 characters)
-cidr_search.py:51:80: E501 line too long (83 > 79 characters)
-cidr_search.py:60:80: E501 line too long (83 > 79 characters)
 cidr_search.py:69:1: E302 expected 2 blank lines, found 1
 cidr_search.py:69:26: E231 missing whitespace after ','
 cidr_search.py:69:33: E231 missing whitespace after ','
 cidr_search.py:71:36: E231 missing whitespace after ','
 cidr_search.py:71:43: E231 missing whitespace after ','
 cidr_search.py:76:1: E302 expected 2 blank lines, found 1
-cidr_search.py:77:80: E501 line too long (99 > 79 characters)
 cidr_search.py:80:1: E302 expected 2 blank lines, found 1
 cidr_search.py:97:30: E231 missing whitespace after ','
 cidr_search.py:97:37: E231 missing whitespace after ','
