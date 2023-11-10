@@ -38,3 +38,6 @@ cidr_search.py:99:1: E305 expected 2 blank lines after class or function definit
 cidr_search.py:112:39: E231 missing whitespace after ','
 $
 ```
+```
+pip install black
+```
