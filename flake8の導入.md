@@ -1,5 +1,5 @@
 ```
-pip3 install hacking flake8-import-order flake8-pep257
+pip3 install hacking flake8-import-order flake8-pep257 pep8
 ```
 
 ```
