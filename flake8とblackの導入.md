@@ -39,5 +39,6 @@ cidr_search.py:112:39: E231 missing whitespace after ','
 $
 ```
 ```
-pip install black
+$ pip install black
+$ black test.py
 ```
